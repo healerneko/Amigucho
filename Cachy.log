@@ -1,0 +1,61 @@
+=== SISTEMA ===
+Linux PowerfullTool 7.3.5-2-cachyos #1 SMP PREEMPT_DYNAMIC Sat, 21 Nov 2026 09:27:55 +0000 x86_64 GNU/Linux
+
+=== USB ===
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 002: ID 3151:3020 YICHIP Wireless Device
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 003 Device 002: ID 8087:0024 Intel Corp. Integrated Rate Matching Hub
+Bus 003 Device 003: ID 058f:6366 Alcor Micro Corp. Multi Flash Reader
+Bus 004 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 004 Device 002: ID 8087:0024 Intel Corp. Integrated Rate Matching Hub
+Bus 004 Device 004: ID 147e:1002 Upek Biometric Touchchip/Touchstrip Fingerprint Sensor
+Bus 004 Device 005: ID 0a5c:21f4 Broadcom Corp. BCM20702A0
+Bus 004 Device 006: ID 5986:0295 Bison Electronics Inc. Lenovo Integrated Webcam
+
+=== ADB ===
+List of devices attached
+
+
+=== EVENTOS USB RECENTES ===
+[26908.596563] usb 1-4: New USB device found, idVendor=3537, idProduct=2106, bcdDevice= 1.00
+[26908.597719] usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[26908.597727] usb 1-4: Product: HID zk
+[26908.597732] usb 1-4: Manufacturer: Zikway
+[26908.600332] hid-generic 0003:3537:2106.0018: hiddev97,hidraw2: USB HID v1.11 Device [Zikway HID zk] on usb-0000:00:14.0-4/input0
+[28777.571285] usb 4-1.2: USB disconnect, device number 13
+[28777.572795] rndis_host 4-1.2:1.0 enp0s26u1u2: unregister 'rndis_host' usb-0000:00:1a.0-1.2, RNDIS device
+[28777.744791] usb 4-1.2: new high-speed USB device number 14 using ehci-pci
+[28778.237800] usb 4-1.2: device not accepting address 14, error -71
+[28778.512775] usb 4-1.2: new high-speed USB device number 15 using ehci-pci
+[28778.600058] usb 4-1.2: New USB device found, idVendor=04e8, idProduct=6864, bcdDevice= 4.00
+[28778.602920] usb 4-1.2: New USB device strings: Mfr=7, Product=8, SerialNumber=9
+[28778.602930] usb 4-1.2: Product: SAMSUNG_Android
+[28778.602935] usb 4-1.2: Manufacturer: SAMSUNG
+[28778.602938] usb 4-1.2: SerialNumber: R9QN10CCEAX
+[28778.608128] rndis_host 4-1.2:1.0 usb0: register 'rndis_host' at usb-0000:00:1a.0-1.2, RNDIS device, fa:cc:e1:0d:f0:dd
+[28779.009636] rndis_host 4-1.2:1.0 enp0s26u1u2: renamed from usb0
+[28794.723167] usb 4-1.2: USB disconnect, device number 15
+[28794.725216] rndis_host 4-1.2:1.0 enp0s26u1u2: unregister 'rndis_host' usb-0000:00:1a.0-1.2, RNDIS device
+[28794.910223] usb 4-1.2: new high-speed USB device number 16 using ehci-pci
+[28794.989685] usb 4-1.2: New USB device found, idVendor=04e8, idProduct=6864, bcdDevice= 4.00
+[28794.992545] usb 4-1.2: New USB device strings: Mfr=7, Product=8, SerialNumber=9
+[28794.992554] usb 4-1.2: Product: SAMSUNG_Android
+[28794.992558] usb 4-1.2: Manufacturer: SAMSUNG
+[28794.992560] usb 4-1.2: SerialNumber: R9QN10CCEAX
+[28794.996847] rndis_host 4-1.2:1.0 usb0: register 'rndis_host' at usb-0000:00:1a.0-1.2, RNDIS device, fa:cc:e1:0d:f0:dd
+[28795.036621] rndis_host 4-1.2:1.0 enp0s26u1u2: renamed from usb0
+[28795.235173] usb 4-1.2: USB disconnect, device number 16
+[28795.237189] rndis_host 4-1.2:1.0 enp0s26u1u2: unregister 'rndis_host' usb-0000:00:1a.0-1.2, RNDIS device
+[28795.646181] usb 4-1.2: new high-speed USB device number 17 using ehci-pci
+[28795.732722] usb 4-1.2: New USB device found, idVendor=04e8, idProduct=6864, bcdDevice= 4.00
+[28795.735064] usb 4-1.2: New USB device strings: Mfr=7, Product=8, SerialNumber=9
+[28795.735072] usb 4-1.2: Product: SAMSUNG_Android
+[28795.735077] usb 4-1.2: Manufacturer: SAMSUNG
+[28795.735080] usb 4-1.2: SerialNumber: R9QN10CCEAX
+[28795.739832] rndis_host 4-1.2:1.0 usb0: register 'rndis_host' at usb-0000:00:1a.0-1.2, RNDIS device, 2e:c6:a0:c5:50:d8
+[28795.783002] rndis_host 4-1.2:1.0 enp0s26u1u2: renamed from usb0
+[37981.250566] usb 4-1.2: USB disconnect, device number 17
+[37981.252018] rndis_host 4-1.2:1.0 enp0s26u1u2: unregister 'rndis_host' usb-0000:00:1a.0-1.2, RNDIS device
+[60431.673055] usb 1-4: USB disconnect, device number 33
