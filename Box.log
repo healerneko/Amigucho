@@ -1,0 +1,46 @@
+=== DISPOSITIVO ===
+Google
+UniTV V10
+10
+29
+
+=== ANDROID ===
+google/walley/titan-p1:10/QP1A.191105.004/eng.chengw.20260106.142815:user/dev-keys
+
+=== MEMORIA ===
+		total        used        free      shared     buffers
+Mem:             970M        911M         60M        5.5M        560K
+-/+ buffers/cache:           910M         60M
+Swap:            728M         28K        728M
+
+=== ARMAZENAMENTO ===
+Filesystem                                             Size  Used Avail Use% Mounted on
+tmpfs                                                  485M  616K  485M   1% /dev
+tmpfs                                                  485M     0  485M   0% /mnt
+tmpfs                                                  485M     0  485M   0% /apex
+/dev/block/mmcblk0p11                                   11M   72K   11M   1% /metadata
+/dev/block/dm-0                                        968M  965M     0 100% /
+/dev/block/dm-1                                        146M  145M     0 100% /vendor
+/dev/block/dm-2                                        109M  109M     0 100% /product
+/dev/block/mmcblk0p17                                  4.1G  2.4G  1.6G  60% /data
+/dev/block/mmcblk0p7                                   860M  924K  834M   1% /cache
+/dev/block/mmcblk0p16                                   16M  2.0K   16M   1% /Reserve0
+/dev/block/dm-3                                         30G  0.9G   29G   4% /mnt/expand/7b70a128-5f93-4261-a721-1868064c7732
+/mnt/expand/7b70a128-5f93-4261-a721-1868064c7732/media  30G  0.9G   29G   4% /storage/emulated
+
+=== BATERIA ===
+Current Battery Service state:
+  AC powered: false
+  USB powered: false
+  Wireless powered: false
+  Max charging current: 0
+  Max charging voltage: 0
+  Charge counter: 0
+  status: 1
+  health: 1
+  present: false
+  level: 0
+  scale: 100
+  voltage: 0
+  temperature: 0
+  technology: 
