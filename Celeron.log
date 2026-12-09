@@ -1,0 +1,124 @@
+==================================
+       CELERON.LOG
+       AUDITORIA DIVINA
+==================================
+
+=== DATA ===
+qua 09 dez 2026 10:45:34 -03
+
+=== ESPACO EM DISCO ===
+Sist. Arq.      Tam. Usado Disp. Uso% Montado em
+/dev/sda2       462G  137G  324G  30% /
+
+=== USO POR DIRETORIO ===
+0	/mnt
+15M	/etc
+1,3G	/opt
+5,8G	/var
+15G	/usr
+35G	/
+
+=== DIRETORIOS DO HOME ===
+0	/home/healerneko/Modelos
+0	/home/healerneko/Músicas
+0	/home/healerneko/.ollama
+0	/home/healerneko/Projetos
+0	/home/healerneko/Público
+0	/home/healerneko/Vídeos
+8,0K	/home/healerneko/.ssh
+8,0K	/home/healerneko/TheoTown
+12K	/home/healerneko/.android
+24K	/home/healerneko/Área de trabalho
+44K	/home/healerneko/.steam
+68K	/home/healerneko/.pki
+7,4M	/home/healerneko/Applications
+52M	/home/healerneko/Imagens
+210M	/home/healerneko/.cargo
+423M	/home/healerneko/.var
+494M	/home/healerneko/paru
+3,2G	/home/healerneko/.wine
+8,3G	/home/healerneko/.config
+8,7G	/home/healerneko/.cache
+12G	/home/healerneko/Downloads
+15G	/home/healerneko/.local
+28G	/home/healerneko/Documentos
+43G	/home/healerneko/Games
+118G	/home/healerneko
+
+=== ARQUIVOS MAIORES QUE 2 GB ===
+13958643712 /swapfile
+
+=== USO DO BTRFS ===
+Overall:
+    Device size:		 461.76GiB
+    Device allocated:		 285.02GiB
+    Device unallocated:		 176.74GiB
+    Device missing:		     0.00B
+    Device slack:		     0.00B
+    Used:			 136.42GiB
+    Free (estimated):		 323.23GiB	(min: 234.86GiB)
+    Free (statfs, df):		 323.23GiB
+    Data ratio:			      1.00
+    Metadata ratio:		      2.00
+    Global reserve:		 372.08MiB	(used: 0.00B)
+    Multiple profiles:		        no
+
+Data,single: Size:281.01GiB, Used:134.51GiB (47.87%)
+   /dev/sda2	 281.01GiB
+
+Metadata,DUP: Size:2.00GiB, Used:978.94MiB (47.80%)
+   /dev/sda2	   4.00GiB
+
+System,DUP: Size:8.00MiB, Used:48.00KiB (0.59%)
+   /dev/sda2	  16.00MiB
+
+Unallocated:
+   /dev/sda2	 176.74GiB
+
+=== SUBVOLUMES BTRFS ===
+ID 256 gen 35416 top level 5 path @
+ID 257 gen 35417 top level 5 path @home
+ID 258 gen 88 top level 5 path @root
+ID 259 gen 47 top level 5 path @srv
+ID 260 gen 35250 top level 5 path @cache
+ID 261 gen 35376 top level 5 path @tmp
+ID 262 gen 35417 top level 5 path @log
+ID 263 gen 51 top level 256 path var/lib/portables
+ID 264 gen 51 top level 256 path var/lib/machines
+ID 265 gen 31075 top level 256 path .snapshots
+ID 266 gen 79 top level 265 path .snapshots/1/snapshot
+ID 267 gen 80 top level 265 path .snapshots/2/snapshot
+ID 268 gen 81 top level 265 path .snapshots/3/snapshot
+ID 269 gen 82 top level 265 path .snapshots/4/snapshot
+ID 270 gen 84 top level 265 path .snapshots/5/snapshot
+ID 271 gen 85 top level 265 path .snapshots/6/snapshot
+ID 272 gen 111 top level 265 path .snapshots/7/snapshot
+ID 273 gen 112 top level 265 path .snapshots/8/snapshot
+ID 274 gen 115 top level 265 path .snapshots/9/snapshot
+ID 275 gen 116 top level 265 path .snapshots/10/snapshot
+ID 276 gen 126 top level 265 path .snapshots/11/snapshot
+ID 277 gen 127 top level 265 path .snapshots/12/snapshot
+ID 278 gen 130 top level 265 path .snapshots/13/snapshot
+ID 279 gen 131 top level 265 path .snapshots/14/snapshot
+ID 280 gen 133 top level 265 path .snapshots/15/snapshot
+ID 281 gen 134 top level 265 path .snapshots/16/snapshot
+ID 282 gen 317 top level 265 path .snapshots/17/snapshot
+ID 283 gen 318 top level 265 path .snapshots/18/snapshot
+ID 284 gen 2325 top level 265 path .snapshots/19/snapshot
+ID 285 gen 2329 top level 265 path .snapshots/20/snapshot
+ID 286 gen 2416 top level 265 path .snapshots/21/snapshot
+ID 287 gen 2417 top level 265 path .snapshots/22/snapshot
+ID 288 gen 3158 top level 265 path .snapshots/23/snapshot
+ID 289 gen 3159 top level 265 path .snapshots/24/snapshot
+ID 290 gen 3170 top level 265 path .snapshots/25/snapshot
+ID 291 gen 3171 top level 265 path .snapshots/26/snapshot
+ID 292 gen 7433 top level 265 path .snapshots/27/snapshot
+ID 293 gen 7435 top level 265 path .snapshots/28/snapshot
+ID 294 gen 7452 top level 265 path .snapshots/29/snapshot
+ID 295 gen 7453 top level 265 path .snapshots/30/snapshot
+ID 296 gen 7460 top level 265 path .snapshots/31/snapshot
+ID 297 gen 7461 top level 265 path .snapshots/32/snapshot
+ID 298 gen 7528 top level 265 path .snapshots/33/snapshot
+ID 299 gen 7529 top level 265 path .snapshots/34/snapshot
+ID 300 gen 7565 top level 265 path .snapshots/35/snapshot
+ID 301 gen 7566 top level 265 path .snapshots/36/snapshot
